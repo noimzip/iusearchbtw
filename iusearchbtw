@@ -1,0 +1,27 @@
+uname -n
+
+echo -e '\e[34m                                      -`                                    \e[0m'
+echo -e '\e[34m                                     .o+`                                   \e[0m'
+echo -e '\e[34m                                    `ooo/                                   \e[0m'
+echo -e '\e[34m                                   `+oooo:                                  \e[0m'
+echo -e '\e[34m                                  `+oooooo:                                 \e[0m'
+echo -e '\e[34m                                  -+oooooo+:                                \e[0m'
+echo -e '\e[34m                                `/:-:++oooo+:                               \e[0m'
+echo -e '\e[34m                               `/++++/+++++++:                              \e[0m'
+echo -e '\e[34m                              `/++++++++++++++:                             \e[0m'
+echo -e '\e[34m                             `/+++ooooooooooooo/`                           \e[0m'
+echo -e '\e[34m                            ./ooosssso++osssssso+`                          \e[0m'
+echo -e '\e[34m                           .oossssso-````/ossssss+`                         \e[0m'
+echo -e '\e[34m                          -osssssso.      :ssssssso.                        \e[0m'
+echo -e '\e[34m                         :osssssss/        osssso+++.                       \e[0m'
+echo -e '\e[34m                        /ossssssss/        +ssssooo/-                       \e[0m'
+echo -e '\e[34m                      `/ossssso+/:-        -:/+osssso+-                     \e[0m'
+echo -e '\e[34m                     `+sso+:-`                 `.-/+oso:                    \e[0m'
+echo -e '\e[34m                    `++:.                           `-/+/                   \e[0m'
+echo -e '\e[34m                    .`                                 `/                   \e[0m'
+echo -e "\e[34m    ____                      ___              __         __    __          \e[0m"
+echo -e "\e[34m   /  _/  __  __________     /   |  __________/ /_       / /_  / /__      __\e[0m"
+echo -e "\e[34m   / /   / / / / ___/ _ \   / /| | / ___/ ___/ __ \     / __ \/ __/ | /| / /\e[0m"
+echo -e "\e[34m _/ /   / /_/ (__  )  __/  / ___ |/ /  / /__/ / / /    / /_/ / /_ | |/ |/ / \e[0m"
+echo -e "\e[34m/___/   \__,_/____/\___/  /_/  |_/_/   \___/_/ /_( )  /_.___/\__/ |__/|__/  \e[0m"
+echo -e "\e[34m                                                 |/                         \e[0m"
